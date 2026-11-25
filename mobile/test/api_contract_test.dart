@@ -73,7 +73,7 @@ void main() {
 
   test('mobile paths and verdicts exist in the committed OpenAPI contract', () {
     final schema =
-        jsonDecode(File('../docs/openapi.json').readAsStringSync()) as Map;
+        jsonDecode(File('../openapi.json').readAsStringSync()) as Map;
     final paths = schema['paths'] as Map;
     for (final path in [
       '/api/v1/auth/login',

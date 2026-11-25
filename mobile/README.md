@@ -39,7 +39,7 @@ feature's `di.dart` wires its layers together.
 
 ## API contract
 
-Paths and DTOs follow [`docs/openapi.json`](../docs/openapi.json) and the
+Paths and DTOs follow [`openapi.json`](../openapi.json) and the
 [Flutter integration guide](../docs/api-m6.md). Scan and manual admission share
 `POST /api/v1/checkin/scan?event_id=…`; admission depends on the returned verdict,
 not the HTTP status. See `test/api_contract_test.dart` for request/response,

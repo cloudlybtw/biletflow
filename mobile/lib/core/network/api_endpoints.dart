@@ -1,4 +1,4 @@
-/// Paths follow the committed docs/openapi.json contract.
+/// Paths follow the committed openapi.json contract.
 abstract final class ApiEndpoints {
   static const _v1 = '/api/v1';
   static const login = '$_v1/auth/login';

@@ -3,7 +3,7 @@ from pathlib import Path
 
 from app.main import app
 
-OUTPUT_PATH = Path(__file__).resolve().parents[3] / "docs" / "openapi.json"
+OUTPUT_PATH = Path(__file__).resolve().parents[3] / "openapi.json"
 
 
 def main() -> None:
